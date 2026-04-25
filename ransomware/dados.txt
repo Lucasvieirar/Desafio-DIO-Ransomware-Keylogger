@@ -1,0 +1,5 @@
+nome: jose da silva
+cpf: 123456789
+telefone: 88 999999999
+email: jose@silva.com
+endereco: rua 100

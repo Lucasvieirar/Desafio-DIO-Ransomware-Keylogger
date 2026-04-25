@@ -1,0 +1,5 @@
+1- vai ficar em segundo plano.
+2- Toda vez que o suário digitar uma tecla, o programa vai capturar
+3- o que foi digitado, será gravado em um arquivo .txt.
+4- O arquivo vai mostrar o que foi digitado, de forma sequencial.
+
